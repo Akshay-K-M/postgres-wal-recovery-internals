@@ -29,6 +29,7 @@ bgwriter_lru_maxpages = 0        # pages reach the table file only via checkpoin
 shared_buffers = 4MB             # small, so gdb can scan the buffer pool quickly
 max_connections = 30
 log_checkpoints = on
+log_startup_progress_interval = 0  # its SIGALRM re-hits a gdb breakpoint when a recovery step is paused for 10s+
 """
 
 
